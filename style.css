@@ -21,9 +21,13 @@ header{
 .producto{
     background:white;
     padding:15px;
-    border-radius:10px;
+    border-radius:15px;
     width:250px;
     text-align:center;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+
+    transition:0.3s;
 }
 
 .producto img{
@@ -52,4 +56,26 @@ button{
         width:90%;
     }
 
+}
+.producto:hover{
+    transform:translateY(-5px);
+}
+.whatsapp{
+
+    position:fixed;
+
+    bottom:20px;
+    right:20px;
+
+    background:#25D366;
+
+    color:white;
+
+    padding:15px 20px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:bold;
 }
